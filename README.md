@@ -18,8 +18,6 @@ This project implements an advanced stock price prediction model utilizing a **S
 
 A non-linear XGBoost meta-learner evaluates and optimally weights the predictions of these three models to generate highly accurate future price predictions with **Volatility-Adjusted 95% confidence intervals**.
 
-Video Demonstration - https://youtu.be/z8sXhWrwU0o
-
 ## 💻 Features
 
 - **Macro-Economic Engine:** Retrieves data from Yahoo Finance and enriches the target stock with global indicators: S&P 500 (`^GSPC`), Volatility Index (`^VIX`), and Treasury Yield (`^TNX`).
