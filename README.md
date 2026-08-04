@@ -1,13 +1,5 @@
 # Hybrid Stock Market Prediction Model
 
-<div align="center">
-
-![GitHub last commit](https://img.shields.io/github/last-commit/harshitt13/Stock-Market-Prediction-Model)
-![GitHub repo size](https://img.shields.io/github/repo-size/harshitt13/Stock-Market-Prediction-Model)
-![GitHub stars](https://img.shields.io/github/stars/harshitt13/Stock-Market-Prediction-Model)
-[![wakatime](https://wakatime.com/badge/github/harshitt13/Stock-Market-Prediction-Using-ML.svg)](https://wakatime.com/badge/github/harshitt13/Stock-Market-Prediction-Using-ML)
-
-</div>
 
 ## 🎯 Project Overview
 
@@ -46,7 +38,7 @@ A non-linear XGBoost meta-learner evaluates and optimally weights the prediction
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/harshitt13/Stock-Market-Prediction-Model.git
+git clone https://github.com/Adhiraj2601/Stock-Market-Prediction-Model.git
 cd Stock-Market-Prediction-Model
 ```
 
